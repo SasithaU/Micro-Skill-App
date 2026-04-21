@@ -1,0 +1,48 @@
+{
+  "source": "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/QuizResultView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Result",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nice work",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "Almost there",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "Continue Learning",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "Back to Home",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 31
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,99 @@
+{
+  "" : {
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroApp-primary.dia",
+    "emit-module-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroApp-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroApp-primary-emit-module.dia",
+    "pch" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroApp-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroApp-primary.swiftdeps"
+  },
+  "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/AppState.swift" : {
+    "const-values" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/AppState.swiftconstvalues",
+    "dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/AppState.d",
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/AppState.dia",
+    "index-unit-output-path" : "/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/AppState.o",
+    "llvm-bc" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/AppState.bc",
+    "object" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/AppState.o",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/AppState.swiftdeps",
+    "swiftmodule" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/AppState~partial.swiftmodule"
+  },
+  "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/HomeDashboardView.swift" : {
+    "const-values" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomeDashboardView.swiftconstvalues",
+    "dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomeDashboardView.d",
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomeDashboardView.dia",
+    "index-unit-output-path" : "/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomeDashboardView.o",
+    "llvm-bc" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomeDashboardView.bc",
+    "object" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomeDashboardView.o",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomeDashboardView.swiftdeps",
+    "swiftmodule" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomeDashboardView~partial.swiftmodule"
+  },
+  "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/HomePlaceholderView.swift" : {
+    "const-values" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomePlaceholderView.swiftconstvalues",
+    "dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomePlaceholderView.d",
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomePlaceholderView.dia",
+    "index-unit-output-path" : "/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomePlaceholderView.o",
+    "llvm-bc" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomePlaceholderView.bc",
+    "object" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomePlaceholderView.o",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomePlaceholderView.swiftdeps",
+    "swiftmodule" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/HomePlaceholderView~partial.swiftmodule"
+  },
+  "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/Lesson.swift" : {
+    "const-values" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/Lesson.swiftconstvalues",
+    "dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/Lesson.d",
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/Lesson.dia",
+    "index-unit-output-path" : "/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/Lesson.o",
+    "llvm-bc" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/Lesson.bc",
+    "object" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/Lesson.o",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/Lesson.swiftdeps",
+    "swiftmodule" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/Lesson~partial.swiftmodule"
+  },
+  "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/LessonView.swift" : {
+    "const-values" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/LessonView.swiftconstvalues",
+    "dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/LessonView.d",
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/LessonView.dia",
+    "index-unit-output-path" : "/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/LessonView.o",
+    "llvm-bc" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/LessonView.bc",
+    "object" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/LessonView.o",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/LessonView.swiftdeps",
+    "swiftmodule" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/LessonView~partial.swiftmodule"
+  },
+  "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/NewestMicroAppApp.swift" : {
+    "const-values" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroAppApp.swiftconstvalues",
+    "dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroAppApp.d",
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroAppApp.dia",
+    "index-unit-output-path" : "/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroAppApp.o",
+    "llvm-bc" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroAppApp.bc",
+    "object" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroAppApp.o",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroAppApp.swiftdeps",
+    "swiftmodule" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/NewestMicroAppApp~partial.swiftmodule"
+  },
+  "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/OnboardingView.swift" : {
+    "const-values" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/OnboardingView.swiftconstvalues",
+    "dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/OnboardingView.d",
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/OnboardingView.dia",
+    "index-unit-output-path" : "/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/OnboardingView.o",
+    "llvm-bc" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/OnboardingView.bc",
+    "object" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/OnboardingView.o",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/OnboardingView.swiftdeps",
+    "swiftmodule" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/OnboardingView~partial.swiftmodule"
+  },
+  "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/SplashView.swift" : {
+    "const-values" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/SplashView.swiftconstvalues",
+    "dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/SplashView.d",
+    "diagnostics" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/SplashView.dia",
+    "index-unit-output-path" : "/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/SplashView.o",
+    "llvm-bc" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/SplashView.bc",
+    "object" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/SplashView.o",
+    "swift-dependencies" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/SplashView.swiftdeps",
+    "swiftmodule" : "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/DerivedData/Build/Intermediates.noindex/NewestMicroApp.build/Debug-iphonesimulator/NewestMicroApp.build/Objects-normal/x86_64/SplashView~partial.swiftmodule"
+  }
+}

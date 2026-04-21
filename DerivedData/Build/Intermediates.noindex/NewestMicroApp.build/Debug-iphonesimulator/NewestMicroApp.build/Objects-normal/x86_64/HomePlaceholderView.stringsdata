@@ -1,0 +1,24 @@
+{
+  "source": "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/HomePlaceholderView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Welcome, %@",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 12
+        }
+      },
+      {
+        "comment": "",
+        "key": "Iteration 1 is complete. The next step is building the Home dashboard and lesson system on top of this flow.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 15
+        }
+      }
+    ]
+  },
+  "version": 1
+}

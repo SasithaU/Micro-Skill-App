@@ -1,0 +1,72 @@
+{
+  "source": "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/HomeDashboardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Hi, %@",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pick up where you left off with fast lessons that fit into your day.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "Continue Learning",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Your lessons will appear here.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 77
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review Lesson",
+        "location": {
+          "startingColumn": 55,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "Start Lesson",
+        "location": {
+          "startingColumn": 73,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "Today’s Lessons",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ • %lld min",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 103
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,48 @@
+{
+  "source": "/Users/cobsccomp242p-055/work-cobsccomp242p-055/NewestMicroApp/NewestMicroApp/LessonView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Lesson",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "About %lld minute read",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "Lesson Completed",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Complete Lesson",
+        "location": {
+          "startingColumn": 72,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Start Quiz",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 46
+        }
+      }
+    ]
+  },
+  "version": 1
+}
